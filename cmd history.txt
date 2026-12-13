@@ -1,0 +1,11 @@
+git init
+git add *
+git commit -m "Cmd History"
+git config --global user.email "n8487376@gmail.com"
+git config --global user.name "Nick8444"
+git commit -m "Cmd History"
+git push
+git branch -M main
+git remote add origin https://github.com/Nick8444/jsdj.git
+git push -u origin main
+doskey /history
